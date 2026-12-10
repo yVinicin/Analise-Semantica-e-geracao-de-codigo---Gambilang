@@ -1,0 +1,18 @@
+@ Sucesso: aritmetica, unarios e conversao int -> real
+int a <- 10;
+int b <- 3;
+real x <- 2.5;
+real y;
+
+y <- a + x;
+real z <- b * x;
+int prod <- (a + b) * 2;
+int neg <- -a;
+int pos <- +b;
+real div <- 10 / 2.5;
+
+print y;
+print z;
+print prod;
+print neg;
+print div;

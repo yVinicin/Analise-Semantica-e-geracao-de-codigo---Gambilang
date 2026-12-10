@@ -1,0 +1,27 @@
+@ Sucesso: if/else, while e for (passo default e explicito)
+int n <- 5;
+bool ok <- true;
+
+if (n > 0) [
+    print "positivo";
+] else [
+    print "nao positivo";
+]
+
+if (ok) [
+    print "flag verdadeira";
+]
+
+int c <- 0;
+while (c < 2) [
+    print c;
+    c <- c + 1;
+]
+
+for (i, 0..2) [
+    print i;
+]
+
+for (j, 5..1, 2) [
+    print j;
+]

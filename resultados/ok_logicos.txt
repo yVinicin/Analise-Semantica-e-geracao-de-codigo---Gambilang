@@ -1,0 +1,46 @@
+Compilacao concluida com sucesso!
+
+--- CODIGO DE TRES ENDERECOS ---
+a = 10
+b = 20
+h = 1.8
+t1 = 0
+r1 = t1
+t2 = 0
+r2 = t2
+if a < b goto L1
+t3 = 0
+goto L2
+L1:
+t3 = 1
+L2:
+if h >= 1.70 goto L3
+t4 = 0
+goto L4
+L3:
+t4 = 1
+L4:
+t5 = t3 AND t4
+ifFalse t5 goto L5
+t6 = 1
+r1 = t6
+L5:
+if a == 10 goto L6
+t7 = 0
+goto L7
+L6:
+t7 = 1
+L7:
+if b != 20 goto L8
+t8 = 0
+goto L9
+L8:
+t8 = 1
+L9:
+t9 = t7 OR t8
+ifFalse t9 goto L10
+t10 = 1
+r2 = t10
+L10:
+print r1
+print r2

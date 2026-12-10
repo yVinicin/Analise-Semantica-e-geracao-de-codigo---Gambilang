@@ -1,0 +1,20 @@
+@ Sucesso: relacionais e AND/OR
+int a <- 10;
+int b <- 20;
+real h <- 1.8;
+bool r1;
+bool r2;
+
+r1 <- false;
+r2 <- false;
+
+if (a < b AND h >= 1.70) [
+    r1 <- true;
+]
+
+if (a = 10 OR b != 20) [
+    r2 <- true;
+]
+
+print r1;
+print r2;

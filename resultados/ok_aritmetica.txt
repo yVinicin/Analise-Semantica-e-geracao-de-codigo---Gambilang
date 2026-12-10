@@ -1,0 +1,26 @@
+Compilacao concluida com sucesso!
+
+--- CODIGO DE TRES ENDERECOS ---
+a = 10
+b = 3
+x = 2.5
+t1 = inttoreal(a)
+t2 = t1 + x
+y = t2
+t3 = inttoreal(b)
+t4 = t3 * x
+z = t4
+t5 = a + b
+t6 = t5 * 2
+prod = t6
+t7 = -a
+neg = t7
+pos = b
+t8 = inttoreal(10)
+t9 = t8 / 2.5
+div = t9
+print y
+print z
+print prod
+print neg
+print div

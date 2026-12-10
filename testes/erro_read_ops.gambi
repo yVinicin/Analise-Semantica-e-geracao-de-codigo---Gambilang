@@ -1,0 +1,13 @@
+@ Erros: read de variavel inexistente e operadores com tipos errados
+read fantasma;
+
+bool p <- true;
+bool q <- false;
+int n <- p + q;
+str a <- "a";
+str b <- "b";
+int m <- a * 2;
+
+if (p AND n) [
+    print p;
+]

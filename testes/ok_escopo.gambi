@@ -1,0 +1,16 @@
+@ Sucesso: escopos por bloco [ ] e shadowing
+int x <- 1;
+print x;
+
+if (x = 1) [
+    int x <- 99;
+    print x;
+]
+
+print x;
+
+while (x < 2) [
+    int y <- 7;
+    print y;
+    x <- x + 1;
+]

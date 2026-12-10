@@ -1,0 +1,15 @@
+Compilacao concluida com sucesso!
+
+--- CODIGO DE TRES ENDERECOS ---
+t1 = 0
+ativo = t1
+print "Informe o valor:"
+read valor
+print valor
+print "Informe o nome:"
+read nome
+print nome
+print "Informe a altura:"
+read altura
+print altura
+print ativo

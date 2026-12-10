@@ -1,0 +1,22 @@
+--- ERROS SEMANTICOS ---
+Erro Semantico na linha 2, coluna 6: Variavel 'fantasma' nao declarada
+Erro Semantico na linha 6, coluna 12: Operador '+' exige operandos int ou real, recebeu 'bool' e 'bool'
+Erro Semantico na linha 9, coluna 12: Operador '*' exige operandos int ou real, recebeu 'str' e 'int'
+Erro Semantico na linha 11, coluna 11: Variavel 'n' usada sem inicializacao
+Erro Semantico na linha 11, coluna 7: Operador 'AND' exige bool a direita, recebeu 'int'
+
+Compilacao concluida com 0 erro(s) sintatico(s) e 5 erro(s) semantico(s).
+
+--- CODIGO DE TRES ENDERECOS (parcial) ---
+t1 = 1
+p = t1
+t2 = 0
+q = t2
+t3 = p + q
+a = "a"
+b = "b"
+t4 = a * 2
+t5 = p AND n
+ifFalse t5 goto L1
+print p
+L1:

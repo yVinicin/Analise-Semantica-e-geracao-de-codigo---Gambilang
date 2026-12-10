@@ -1,0 +1,25 @@
+@ Erros: condicoes e for invalidos
+int x <- 5;
+real r <- 1.0;
+str s <- "x";
+
+if (x) [
+    print x;
+]
+
+while (r) [
+    print r;
+]
+
+if (s) [
+    print s;
+]
+
+for (k, 0..3, 0) [
+    print k;
+]
+
+bool flag <- true;
+for (flag, 0..2, 1) [
+    print flag;
+]

@@ -1,0 +1,87 @@
+Compilacao concluida com sucesso!
+
+--- CODIGO DE TRES ENDERECOS ---
+n = 5
+t1 = 1
+ok = t1
+if n > 0 goto L1
+t2 = 0
+goto L2
+L1:
+t2 = 1
+L2:
+ifFalse t2 goto L3
+print "positivo"
+goto L4
+L3:
+print "nao positivo"
+L4:
+ifFalse ok goto L5
+print "flag verdadeira"
+L5:
+c = 0
+L6:
+if c < 2 goto L8
+t3 = 0
+goto L9
+L8:
+t3 = 1
+L9:
+ifFalse t3 goto L7
+print c
+t4 = c + 1
+c = t4
+goto L6
+L7:
+i = 0
+L10:
+if 0 < 2 goto L13
+if 0 > 2 goto L14
+if i == 0 goto L11
+goto L12
+L13:
+if i <= 2 goto L11
+goto L12
+L14:
+if i >= 2 goto L11
+goto L12
+L11:
+print i
+if 0 < 2 goto L15
+if 0 > 2 goto L16
+goto L12
+L15:
+t5 = i + 1
+i = t5
+goto L10
+L16:
+t6 = i - 1
+i = t6
+goto L10
+L12:
+j = 5
+L17:
+if 5 < 1 goto L20
+if 5 > 1 goto L21
+if j == 5 goto L18
+goto L19
+L20:
+if j <= 1 goto L18
+goto L19
+L21:
+if j >= 1 goto L18
+goto L19
+L18:
+print j
+if 5 < 1 goto L22
+if 5 > 1 goto L23
+goto L19
+L22:
+t7 = j + 2
+j = t7
+goto L17
+L23:
+t8 = j - 2
+j = t8
+goto L17
+L19:

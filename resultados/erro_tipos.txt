@@ -1,0 +1,24 @@
+--- ERROS SEMANTICOS ---
+Erro Semantico na linha 3, coluna 5: Incompatibilidade de tipos na inicializacao de 'x': esperado 'int', recebeu 'bool'
+Erro Semantico na linha 5, coluna 5: Incompatibilidade de tipos na inicializacao de 'y': esperado 'int', recebeu 'real'
+Erro Semantico na linha 7, coluna 5: Incompatibilidade de tipos na inicializacao de 'z': esperado 'int', recebeu 'str'
+Erro Semantico na linha 8, coluna 6: Incompatibilidade de tipos na inicializacao de 'b': esperado 'bool', recebeu 'int'
+Erro Semantico na linha 9, coluna 5: Incompatibilidade de tipos na inicializacao de 't': esperado 'str', recebeu 'bool'
+Erro Semantico na linha 12, coluna 5: Incompatibilidade de tipos na inicializacao de 'd': esperado 'int', recebeu 'bool'
+
+Compilacao concluida com 0 erro(s) sintatico(s) e 6 erro(s) semantico(s).
+
+--- CODIGO DE TRES ENDERECOS (parcial) ---
+t1 = 1
+f = t1
+r = 1.5
+s = "oi"
+t2 = 1
+a = 2
+if a > 1 goto L1
+t3 = 0
+goto L2
+L1:
+t3 = 1
+L2:
+c = t3

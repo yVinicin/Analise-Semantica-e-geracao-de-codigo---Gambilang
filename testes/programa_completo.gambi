@@ -1,0 +1,77 @@
+@ Programa de entrada GambiLang — cobre todas as primitivas da linguagem
+@ Declarações, atribuições, if/else, while, for, print, read,
+@ operadores aritméticos, relacionais e lógicos, e os quatro tipos.
+
+int idade <- 25;
+real altura <- 1.75;
+bool programador <- true;
+str nome <- "Joao";
+
+print "Bem-vindo ao programa GambiLang!";
+print nome;
+print idade;
+print altura;
+print programador;
+
+@ Decisão com expressão lógica e relacional
+if (idade >= 18) [
+    print idade;
+    print " e maior de idade.";
+] else [
+    print idade;
+    print " e menor de idade.";
+]
+
+@ Expressão lógica composta (AND / OR)
+bool apto <- false;
+if (idade > 18 AND altura >= 1.70) [
+    apto <- true;
+]
+if (programador OR apto) [
+    print "Perfil aprovado";
+]
+
+@ Aritmética e atribuição
+int contador <- 0;
+int soma <- 0;
+real media <- 0.0;
+
+while (contador < 3) [
+    print "Contador no while: ";
+    print contador;
+    soma <- soma + contador;
+    contador <- contador + 1;
+]
+
+@ for com passo explícito (variável de controle implícita como int)
+for (i, 0..2, 1) [
+    print "Contador no for: ";
+    print i;
+    soma <- soma + i;
+]
+
+@ Conversão implícita int -> real na atribuição
+media <- soma;
+
+@ Unários e precedência
+int delta <- -5;
+int produto <- 2 * (3 + 4);
+real razao <- 10 / 2.5;
+
+print "Soma: ";
+print soma;
+print "Media: ";
+print media;
+print "Produto: ";
+print produto;
+print "Razao: ";
+print razao;
+print "Delta: ";
+print delta;
+
+@ Entrada e saída
+str cidade;
+print "Qual a sua cidade?";
+read cidade;
+print "Voce mora em ";
+print cidade;

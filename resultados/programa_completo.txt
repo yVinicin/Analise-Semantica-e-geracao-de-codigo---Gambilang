@@ -1,0 +1,122 @@
+Compilacao concluida com sucesso!
+
+--- CODIGO DE TRES ENDERECOS ---
+idade = 25
+altura = 1.75
+t1 = 1
+programador = t1
+nome = "Joao"
+print "Bem-vindo ao programa GambiLang!"
+print nome
+print idade
+print altura
+print programador
+if idade >= 18 goto L1
+t2 = 0
+goto L2
+L1:
+t2 = 1
+L2:
+ifFalse t2 goto L3
+print idade
+print " e maior de idade."
+goto L4
+L3:
+print idade
+print " e menor de idade."
+L4:
+t3 = 0
+apto = t3
+if idade > 18 goto L5
+t4 = 0
+goto L6
+L5:
+t4 = 1
+L6:
+if altura >= 1.70 goto L7
+t5 = 0
+goto L8
+L7:
+t5 = 1
+L8:
+t6 = t4 && t5
+ifFalse t6 goto L9
+t7 = 1
+apto = t7
+L9:
+t8 = programador || apto
+ifFalse t8 goto L10
+print "Perfil aprovado"
+L10:
+contador = 0
+soma = 0
+media = 0.0
+L11:
+if contador < 3 goto L13
+t9 = 0
+goto L14
+L13:
+t9 = 1
+L14:
+ifFalse t9 goto L12
+print "Contador no while: "
+print contador
+t10 = soma + contador
+soma = t10
+t11 = contador + 1
+contador = t11
+goto L11
+L12:
+i = 0
+L15:
+if 0 < 2 goto L18
+if 0 > 2 goto L19
+if i == 0 goto L16
+goto L17
+L18:
+if i <= 2 goto L16
+goto L17
+L19:
+if i >= 2 goto L16
+goto L17
+L16:
+print "Contador no for: "
+print i
+t12 = soma + i
+soma = t12
+if 0 < 2 goto L20
+if 0 > 2 goto L21
+goto L17
+L20:
+t13 = i + 1
+i = t13
+goto L15
+L21:
+t14 = i - 1
+i = t14
+goto L15
+L17:
+t15 = inttoreal(soma)
+media = t15
+t16 = -5
+delta = t16
+t17 = 3 + 4
+t18 = 2 * t17
+produto = t18
+t19 = inttoreal(10)
+t20 = t19 / 2.5
+razao = t20
+print "Soma: "
+print soma
+print "Media: "
+print media
+print "Produto: "
+print produto
+print "Razao: "
+print razao
+print "Delta: "
+print delta
+print "Qual a sua cidade?"
+read cidade
+print "Voce mora em "
+print cidade

@@ -1,0 +1,19 @@
+@ Sucesso: print e read com tipos declarados
+int valor;
+str nome;
+real altura;
+bool ativo <- false;
+
+print "Informe o valor:";
+read valor;
+print valor;
+
+print "Informe o nome:";
+read nome;
+print nome;
+
+print "Informe a altura:";
+read altura;
+print altura;
+
+print ativo;

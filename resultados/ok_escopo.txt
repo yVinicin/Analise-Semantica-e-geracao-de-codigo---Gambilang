@@ -1,0 +1,30 @@
+Compilacao concluida com sucesso!
+
+--- CODIGO DE TRES ENDERECOS ---
+x = 1
+print x
+if x == 1 goto L1
+t1 = 0
+goto L2
+L1:
+t1 = 1
+L2:
+ifFalse t1 goto L3
+x = 99
+print x
+L3:
+print x
+L4:
+if x < 2 goto L6
+t2 = 0
+goto L7
+L6:
+t2 = 1
+L7:
+ifFalse t2 goto L5
+y = 7
+print y
+t3 = x + 1
+x = t3
+goto L4
+L5:

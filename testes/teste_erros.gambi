@@ -1,0 +1,18 @@
+@ Casos que devem gerar erros semânticos
+int x <- 10;
+int x <- 20;
+y <- 5;
+int z;
+print z;
+bool flag <- true;
+int w <- flag;
+if (x) [
+    print x;
+]
+real r <- 1.5;
+int soma <- x + r;
+str s <- "a";
+int t <- s;
+for (k, 0..5, 0) [
+    print k;
+]

@@ -1,0 +1,12 @@
+@ Erros: incompatibilidade de tipos
+bool f <- true;
+int x <- f;
+real r <- 1.5;
+int y <- r;
+str s <- "oi";
+int z <- s;
+bool b <- 1;
+str t <- true;
+int a <- 2;
+bool c <- a > 1;
+int d <- c;

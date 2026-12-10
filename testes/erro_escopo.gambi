@@ -1,0 +1,12 @@
+@ Erros: nao declarada, redeclaracao e uso sem inicializacao
+int a <- 1;
+int a <- 2;
+b <- 3;
+int c;
+print c;
+int d <- c;
+
+if (a = 1) [
+    int local <- 10;
+]
+print local;

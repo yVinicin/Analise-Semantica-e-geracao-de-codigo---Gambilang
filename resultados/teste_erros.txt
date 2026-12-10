@@ -1,0 +1,51 @@
+--- ERROS SEMANTICOS ---
+Erro Semantico na linha 3, coluna 5: Variavel 'x' ja declarada neste escopo (linha 2)
+Erro Semantico na linha 4, coluna 1: Variavel 'y' nao declarada
+Erro Semantico na linha 6, coluna 7: Variavel 'z' usada sem inicializacao
+Erro Semantico na linha 8, coluna 5: Incompatibilidade de tipos na inicializacao de 'w': esperado 'int', recebeu 'bool'
+Erro Semantico na linha 9, coluna 8: Condicao do 'if' deve ser bool, recebeu 'int'
+Erro Semantico na linha 13, coluna 5: Incompatibilidade de tipos na inicializacao de 'soma': esperado 'int', recebeu 'real'
+Erro Semantico na linha 15, coluna 5: Incompatibilidade de tipos na inicializacao de 't': esperado 'int', recebeu 'str'
+Erro Semantico na linha 16, coluna 16: Passo do 'for' deve ser maior que 0
+
+Compilacao concluida com 0 erro(s) sintatico(s) e 8 erro(s) semantico(s).
+
+--- CODIGO DE TRES ENDERECOS (parcial) ---
+x = 10
+x = 20
+print z
+t1 = 1
+flag = t1
+ifFalse x goto L1
+print x
+L1:
+r = 1.5
+t2 = inttoreal(x)
+t3 = t2 + r
+s = "a"
+k = 0
+L2:
+if 0 < 5 goto L5
+if 0 > 5 goto L6
+if k == 0 goto L3
+goto L4
+L5:
+if k <= 5 goto L3
+goto L4
+L6:
+if k >= 5 goto L3
+goto L4
+L3:
+print k
+if 0 < 5 goto L7
+if 0 > 5 goto L8
+goto L4
+L7:
+t4 = k + 0
+k = t4
+goto L2
+L8:
+t5 = k - 0
+k = t5
+goto L2
+L4:

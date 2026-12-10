@@ -1,0 +1,78 @@
+--- ERROS SEMANTICOS ---
+Erro Semantico na linha 6, coluna 8: Condicao do 'if' deve ser bool, recebeu 'int'
+Erro Semantico na linha 10, coluna 11: Condicao do 'while' deve ser bool, recebeu 'real'
+Erro Semantico na linha 14, coluna 8: Condicao do 'if' deve ser bool, recebeu 'str'
+Erro Semantico na linha 18, coluna 16: Passo do 'for' deve ser maior que 0
+Erro Semantico na linha 23, coluna 6: Variavel de controle do 'for' deve ser int, 'flag' e 'bool'
+
+Compilacao concluida com 0 erro(s) sintatico(s) e 5 erro(s) semantico(s).
+
+--- CODIGO DE TRES ENDERECOS (parcial) ---
+x = 5
+r = 1.0
+s = "x"
+ifFalse x goto L1
+print x
+L1:
+L2:
+ifFalse r goto L3
+print r
+goto L2
+L3:
+ifFalse s goto L4
+print s
+L4:
+k = 0
+L5:
+if 0 < 3 goto L8
+if 0 > 3 goto L9
+if k == 0 goto L6
+goto L7
+L8:
+if k <= 3 goto L6
+goto L7
+L9:
+if k >= 3 goto L6
+goto L7
+L6:
+print k
+if 0 < 3 goto L10
+if 0 > 3 goto L11
+goto L7
+L10:
+t1 = k + 0
+k = t1
+goto L5
+L11:
+t2 = k - 0
+k = t2
+goto L5
+L7:
+t3 = 1
+flag = t3
+flag = 0
+L12:
+if 0 < 2 goto L15
+if 0 > 2 goto L16
+if flag == 0 goto L13
+goto L14
+L15:
+if flag <= 2 goto L13
+goto L14
+L16:
+if flag >= 2 goto L13
+goto L14
+L13:
+print flag
+if 0 < 2 goto L17
+if 0 > 2 goto L18
+goto L14
+L17:
+t4 = flag + 1
+flag = t4
+goto L12
+L18:
+t5 = flag - 1
+flag = t5
+goto L12
+L14:

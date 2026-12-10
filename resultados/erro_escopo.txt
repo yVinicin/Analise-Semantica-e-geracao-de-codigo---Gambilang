@@ -1,0 +1,24 @@
+--- ERROS SEMANTICOS ---
+Erro Semantico na linha 3, coluna 5: Variavel 'a' ja declarada neste escopo (linha 2)
+Erro Semantico na linha 4, coluna 1: Variavel 'b' nao declarada
+Erro Semantico na linha 6, coluna 7: Variavel 'c' usada sem inicializacao
+Erro Semantico na linha 7, coluna 10: Variavel 'c' usada sem inicializacao
+Erro Semantico na linha 12, coluna 7: Variavel 'local' nao declarada
+
+Compilacao concluida com 0 erro(s) sintatico(s) e 5 erro(s) semantico(s).
+
+--- CODIGO DE TRES ENDERECOS (parcial) ---
+a = 1
+a = 2
+print c
+d = c
+if a == 1 goto L1
+t1 = 0
+goto L2
+L1:
+t1 = 1
+L2:
+ifFalse t1 goto L3
+local = 10
+L3:
+print local
